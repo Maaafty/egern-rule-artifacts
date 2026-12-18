@@ -1,8 +1,5 @@
 # Manual force-DIRECT overrides.
 # Keep routing entries paired with Manual_DNS_Domestic or Manual_DNS_Foreign.
-domain_set:
-  # 补齐上游缺失的中国大陆 Steam 下载 CDN
-  - "dl.steam.ksyna.com"
 domain_suffix_set:
   - "gamekee.com"
   - "qiecdn.com"
@@ -10,8 +7,6 @@ domain_suffix_set:
   # Steam CM 长连接走直连，避免下载节点分配按代理出口 IP 落到海外缓存
   - "steamserver.net"
   - "cm.steampowered.com"
-  # 补齐上游缺失的中国大陆 Steam 下载 CDN
-  - "steamcontent.tnkjmec.com"
 # Only numbered regional Steam cache nodes override upstream routing.
 domain_regex_set:
   - '^cache[0-9]+-[a-z0-9-]+\.steamcontent\.com$'

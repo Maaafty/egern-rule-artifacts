@@ -2,16 +2,13 @@
 # Keep entries paired with manual routing rules when routing is also overridden.
 domain_set:
   - "x.ttzgame.cn"
-  # 补齐上游缺失的中国大陆 Steam 下载 CDN
-  - "dl.steam.ksyna.com"
 domain_suffix_set:
   - "gamekee.com"
   - "qiecdn.com"
   - "maj-soul.com"
-  # 与 Manual_DIRECT 保持成对，Steam CM 与国内下载 CDN 使用国内 DNS
+  # 与 Manual_DIRECT 保持成对，Steam CM 使用国内 DNS
   - "steamserver.net"
   - "cm.steampowered.com"
-  - "steamcontent.tnkjmec.com"
 # Keep the same cache-node boundary as Manual_DIRECT.
 domain_regex_set:
   - '^cache[0-9]+-[a-z0-9-]+\.steamcontent\.com$'
