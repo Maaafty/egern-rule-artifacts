@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "amp-api-edge.media.apple.com",
         "cma.itunes.apple.com",
         "cma2.itunes.apple.com",
         "fpinit.itunes.apple.com",
