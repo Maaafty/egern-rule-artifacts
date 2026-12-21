@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "braintree-api.com",
+        "braintreegateway.com",
+        "paypal.com",
+        "paypal.me",
+        "paypalobjects.com",
+        "stripe.com",
+        "stripe.dev",
+        "stripe.network",
+        "stripecdn.com"
+      ]
+    }
+  ]
+}

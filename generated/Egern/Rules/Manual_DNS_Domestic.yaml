@@ -1,7 +1,4 @@
-# Manual DNS domestic overrides.
-# Keep entries paired with manual routing rules when routing is also overridden.
-domain_set:
-  - "x.ttzgame.cn"
+# 手动国内加密 DNS 覆盖（与 Manual_DIRECT.yaml 严格保持成对）
 domain_suffix_set:
   - "gamekee.com"
   - "qiecdn.com"
@@ -9,6 +6,48 @@ domain_suffix_set:
   # 与 Manual_DIRECT 保持成对，Steam CM 使用国内 DNS
   - "steamserver.net"
   - "cm.steampowered.com"
-# Keep the same cache-node boundary as Manual_DIRECT.
+  # 与 Manual_DIRECT 保持成对，直连 PT 站使用国内 DNS
+  - "agsvpt.cn"
+  - "audiences.me"
+  - "btschool.club"
+  - "crabpt.vip"
+  - "cspt.cc"
+  - "cspt.top"
+  - "cyanbug.net"
+  - "discfan.net"
+  - "et8.org"
+  - "gamegamept.com"
+  - "hdarea.club"
+  - "hdcmct.org"
+  - "hdhome.org"
+  - "hdkyl.in"
+  - "hdkylin.com"
+  - "hdsky.me"
+  - "hdtime.org"
+  - "hhanclub.net"
+  - "hitpt.com"
+  - "keepfrds.com"
+  - "lemonhd.club"
+  - "longpt.org"
+  - "m-team.cc"
+  - "monikadesign.uk"
+  - "nicept.net"
+  - "ourbits.club"
+  - "ourhelp.club"
+  - "pandapt.net"
+  - "piggo.me"
+  - "ptchdbits.co"
+  - "ptsbao.club"
+  - "qingwapt.com"
+  - "qingwapt.org"
+  - "springsunday.net"
+  - "sunnypt.top"
+  - "tjupt.org"
+  - "totheglory.im"
+  - "ubits.club"
+  - "xingtan.one"
+  - "yemapt.org"
+  - "zmpt.cc"
+# 与 Manual_DIRECT 保持一致的 Steam 编号缓存节点正则
 domain_regex_set:
   - '^cache[0-9]+-[a-z0-9-]+\.steamcontent\.com$'

@@ -1,12 +1,56 @@
-# Manual force-DIRECT overrides.
-# Keep routing entries paired with Manual_DNS_Domestic or Manual_DNS_Foreign.
+# 手动强制直连规则（需与 Manual_DNS_Domestic.yaml 保持成对）
 domain_suffix_set:
+  # 常规国内直连覆盖
   - "gamekee.com"
   - "qiecdn.com"
   - "maj-soul.com"
   # Steam CM 长连接走直连，避免下载节点分配按代理出口 IP 落到海外缓存
   - "steamserver.net"
   - "cm.steampowered.com"
-# Only numbered regional Steam cache nodes override upstream routing.
+  # 实测国内可直连的活跃 PT 站（避免公共机场共享代理 IP 触发封号）
+  # 被污染或直连不通的站点（dmhy.org、hddolby.com、pterclub.net/com、m-team.io、
+  # fsm.name、leaves.red、rousi.zip、ptlover.cc、agsvpt.com）保持走代理
+  - "agsvpt.cn"
+  - "audiences.me"
+  - "btschool.club"
+  - "crabpt.vip"
+  - "cspt.cc"
+  - "cspt.top"
+  - "cyanbug.net"
+  - "discfan.net"
+  - "et8.org"
+  - "gamegamept.com"
+  - "hdarea.club"
+  - "hdcmct.org"
+  - "hdhome.org"
+  - "hdkyl.in"
+  - "hdkylin.com"
+  - "hdsky.me"
+  - "hdtime.org"
+  - "hhanclub.net"
+  - "hitpt.com"
+  - "keepfrds.com"
+  - "lemonhd.club"
+  - "longpt.org"
+  - "m-team.cc"
+  - "monikadesign.uk"
+  - "nicept.net"
+  - "ourbits.club"
+  - "ourhelp.club"
+  - "pandapt.net"
+  - "piggo.me"
+  - "ptchdbits.co"
+  - "ptsbao.club"
+  - "qingwapt.com"
+  - "qingwapt.org"
+  - "springsunday.net"
+  - "sunnypt.top"
+  - "tjupt.org"
+  - "totheglory.im"
+  - "ubits.club"
+  - "xingtan.one"
+  - "yemapt.org"
+  - "zmpt.cc"
+# 仅编号地区 Steam 缓存节点覆盖上游路由，保持商店与社区走代理
 domain_regex_set:
   - '^cache[0-9]+-[a-z0-9-]+\.steamcontent\.com$'
