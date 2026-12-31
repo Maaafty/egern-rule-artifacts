@@ -274,6 +274,7 @@
         "google-syndication.com",
         "google.ad",
         "google.ae",
+        "google.ai",
         "google.al",
         "google.am",
         "google.as",
@@ -489,6 +490,7 @@
         "googlefiber.com",
         "googlefiber.net",
         "googlefinland.com",
+        "googlegroups.com",
         "googlemail.com",
         "googlemaps.com",
         "googlepagecreator.com",
@@ -855,10 +857,6 @@
         "yt.be",
         "ytimg.com",
         "zukunftswerkstatt.de"
-      ],
-      "domain_regex": [
-        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
-        "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$"
       ]
     }
   ]
